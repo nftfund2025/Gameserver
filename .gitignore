@@ -1,0 +1,16 @@
+# Godot editor cache (rebuilt automatically)
+.godot/
+
+# build outputs: never commit binaries or packages
+*.apk
+*.aab
+*.x86_64
+*.exe
+*.pck
+*.zip
+build/
+export/
+
+# OS files
+.DS_Store
+Thumbs.db
